@@ -1,0 +1,24 @@
+# Extracting 1184 files from /Users/alex-byteport/Projects/nod-fleet
+Traceback (most recent call last):
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/extractor.py", line 7679, in _check_tree_sitter_version
+    from tree_sitter import LANGUAGE_VERSION
+ModuleNotFoundError: No module named 'tree_sitter'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/onto_ast.py", line 301, in <module>
+    main()
+    ~~~~^^
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/onto_ast.py", line 278, in main
+    ttl = extract_project(target, project, full=args.full, confirm=args.confirm)
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/onto_ast.py", line 143, in extract_project
+    result = extract(files, cache_root=target)
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/extractor.py", line 8330, in extract
+    _check_tree_sitter_version()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/alex-byteport/.base-gbl/scripts/ast/extractor.py", line 7681, in _check_tree_sitter_version
+    raise ImportError(
+        "tree-sitter is not installed. Run: pip install 'tree-sitter>=0.23.0'"
+    )
+ImportError: tree-sitter is not installed. Run: pip install 'tree-sitter>=0.23.0'
